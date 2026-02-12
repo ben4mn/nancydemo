@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Inter', system-ui, sans-serif;
+
+  --color-stone-50: #fafaf9;
+  --color-stone-100: #f5f5f4;
+  --color-stone-200: #e7e5e4;
+  --color-stone-300: #d6d3d1;
+  --color-stone-400: #a8a29e;
+  --color-stone-500: #78716c;
+  --color-stone-600: #57534e;
+  --color-stone-700: #44403c;
+  --color-stone-800: #292524;
+  --color-stone-900: #1c1917;
+
+  --color-sage-50: #f6f7f4;
+  --color-sage-100: #e8ebe3;
+  --color-sage-200: #d1d7c7;
+  --color-sage-300: #b3bda3;
+  --color-sage-400: #95a17f;
+  --color-sage-500: #778763;
+  --color-sage-600: #5d6b4e;
+  --color-sage-700: #495540;
+  --color-sage-800: #3c4536;
+  --color-sage-900: #333b2f;
+
+  --color-sky-50: #f0f7fa;
+  --color-sky-100: #daeef5;
+  --color-sky-200: #b5dcea;
+  --color-sky-400: #5fb5d2;
+  --color-sky-600: #3a8fad;
+
+  --color-amber-50: #fefce8;
+  --color-amber-400: #facc15;
+  --color-amber-500: #eab308;
+  --color-amber-600: #ca8a04;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: var(--color-stone-800);
+  background-color: var(--color-stone-50);
+}
+
+::selection {
+  background-color: var(--color-sage-200);
+  color: var(--color-stone-900);
+}
