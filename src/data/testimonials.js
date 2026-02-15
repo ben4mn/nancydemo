@@ -1,0 +1,58 @@
+export const testimonials = [
+  {
+    id: 1,
+    name: 'The Hendersons',
+    role: 'Ranch Buyers, Amsterdam',
+    quote: 'Nancy found our dream property before it even hit the market. Her knowledge of the Gallatin Valley and relationships with local ranchers made all the difference in finding the perfect place for our family.',
+    rating: 5,
+  },
+  {
+    id: 2,
+    name: 'Sarah & Mike T.',
+    role: 'First-Time Buyers, Manhattan',
+    quote: 'As first-time buyers, Nancy made the process feel effortless from start to finish. She went above and beyond to explain every step and fought hard to get us the best deal on our first home.',
+    rating: 5,
+  },
+  {
+    id: 3,
+    name: 'Robert K.',
+    role: 'Seller, Churchill',
+    quote: 'Nancy sold our family ranch for above asking price in under three weeks. Her marketing strategy was exceptional, and she brought in qualified buyers from across the state who truly appreciated the land.',
+    rating: 5,
+  },
+  {
+    id: 4,
+    name: 'Dr. Catherine Wells',
+    role: 'Luxury Buyer, Big Sky',
+    quote: 'Relocating from Seattle, I needed someone who understood both the Montana lifestyle and high-end real estate. Nancy was incredibly patient during our six-month search and found us a home that exceeded every expectation.',
+    rating: 5,
+  },
+  {
+    id: 5,
+    name: 'Tom & Linda Graves',
+    role: 'Land Buyers, Three Forks',
+    quote: 'We spent two years looking for river-front property on our own before working with Nancy. Within a month she had three options for us, and the one we chose is everything we dreamed of for our retirement.',
+    rating: 5,
+  },
+  {
+    id: 6,
+    name: 'Marcus Johnson',
+    role: 'Commercial Buyer, Manhattan',
+    quote: 'Nancy helped us find the perfect space for our brewery on Main Street. She understood our vision from day one and navigated the commercial buying process with the same care she gives to residential clients.',
+    rating: 5,
+  },
+  {
+    id: 7,
+    name: 'The Dawson Family',
+    role: 'Sellers, Belgrade',
+    quote: 'We were nervous about selling our home of twenty years, but Nancy made every step transparent and stress-free. Her staging advice transformed our house, and we received multiple offers within the first weekend.',
+    rating: 5,
+  },
+  {
+    id: 8,
+    name: 'Jack & Annie Rivera',
+    role: 'Ranch Buyers, Gallatin Gateway',
+    quote: 'Coming from out of state, we relied heavily on Nancy to educate us on water rights, grazing leases, and everything else that comes with Montana ranch ownership. She was honest, thorough, and always available when we had questions.',
+    rating: 5,
+  },
+];
